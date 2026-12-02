@@ -1,0 +1,6 @@
+streamlit>=1.57
+pandas
+numpy
+plotly
+scikit-learn
+reportlab>=4.2
